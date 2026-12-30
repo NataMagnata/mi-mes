@@ -1,0 +1,4 @@
+node_modules/
+*respaldo*.json
+*privado*.json
+.DS_Store
